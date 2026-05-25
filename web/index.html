@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>美股量化买卖策略看板</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <section class="topbar">
+      <div>
+        <p class="eyebrow">Backtrader Local Lab</p>
+        <h1>美股量化买卖策略看板</h1>
+      </div>
+      <div class="status">
+        <span id="dataSource">Loading</span>
+        <strong id="generatedAt">--</strong>
+      </div>
+    </section>
+
+    <section class="panel control-panel">
+      <div class="control-main">
+        <button class="action primary" id="runSample">运行本地样本测试</button>
+        <button class="action" id="runYahoo">运行真实行情测试</button>
+        <button class="action" id="runScreen">运行选股扫描</button>
+      </div>
+      <div class="control-fields">
+        <label>本金 <input id="cashInput" type="number" value="10000" min="100" step="100"></label>
+        <label>单次佣金 <input id="commissionInput" type="number" value="2.5" min="0" step="0.5"></label>
+        <label>开始 <input id="startInput" type="date" value="2023-05-01"></label>
+        <label>结束 <input id="endInput" type="date" value="2026-05-01"></label>
+      </div>
+      <div class="run-status" id="runStatus">按钮需要通过本地服务打开：python local_dashboard.py</div>
+    </section>
+
+    <section class="metrics" id="metrics"></section>
+
+    <section class="explain-grid">
+      <div class="panel">
+        <div class="panel-head">
+          <h2>选股策略是什么</h2>
+          <span>Stock Screener</span>
+        </div>
+        <div class="explain-list" id="screenerExplain"></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <h2>买卖策略是什么</h2>
+          <span>Trading Rules</span>
+        </div>
+        <div class="explain-list" id="tradeExplain"></div>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="panel">
+        <div class="panel-head">
+          <h2>板块强弱</h2>
+          <span>Sector Rank</span>
+        </div>
+        <div class="sector-list" id="sectorList"></div>
+      </div>
+
+      <div class="panel wide">
+        <div class="panel-head">
+          <h2>选股候选</h2>
+          <span id="selectedTickers">--</span>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>代码</th>
+                <th>板块</th>
+                <th>评分</th>
+                <th>状态</th>
+                <th>为什么</th>
+                <th>价格</th>
+                <th>RSI</th>
+                <th>3M</th>
+                <th>趋势分</th>
+                <th>动量分</th>
+                <th>风险分</th>
+                <th>6M回撤</th>
+              </tr>
+            </thead>
+            <tbody id="candidateRows"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="panel wide">
+        <div class="panel-head">
+          <h2>资金曲线</h2>
+          <span id="curveRange">--</span>
+        </div>
+        <canvas id="equityChart" width="1100" height="360"></canvas>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <h2>最新价格与状态</h2>
+        </div>
+        <div class="price-list" id="priceList"></div>
+      </div>
+
+      <div class="panel wide">
+        <div class="panel-head">
+          <h2>交易明细</h2>
+          <span id="tradeCount">0</span>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>日期</th>
+                <th>代码</th>
+                <th>方向</th>
+                <th>数量</th>
+                <th>价格</th>
+                <th>成交额</th>
+                <th>佣金</th>
+              </tr>
+            </thead>
+            <tbody id="tradeRows"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <h2>近期信号</h2>
+        </div>
+        <div class="signal-list" id="signalList"></div>
+      </div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

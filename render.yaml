@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: us-strategy-dashboard
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python local_dashboard.py
+    envVars:
+      - key: DASHBOARD_PASSWORD
+        sync: false
+      - key: DASHBOARD_SECRET
+        generateValue: true
