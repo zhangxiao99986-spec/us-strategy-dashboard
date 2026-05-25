@@ -4,7 +4,7 @@ services:
     env: python
     plan: free
     buildCommand: pip install -r requirements.txt
-    startCommand: python local_dashboard.py
+    startCommand: gunicorn local_dashboard:app
     envVars:
       - key: DASHBOARD_PASSWORD
         sync: false

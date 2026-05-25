@@ -1,1 +1,1 @@
-web: python local_dashboard.py
+web: gunicorn local_dashboard:app
