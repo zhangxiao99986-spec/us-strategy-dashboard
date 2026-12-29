@@ -1,0 +1,714 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Text_0" xml:space="preserve">
+    <value>嘿！有什么需要我帮忙的吗？</value>
+  </data>
+  <data name="Text_1" xml:space="preserve">
+    <value>你好！我是魔法师帕西。哈哈哈！嗯……星辰的运行似乎有些不对劲。你的未来……嗯……我也看不见你的未来……这是为什么……？</value>
+  </data>
+  <data name="Text_2" xml:space="preserve">
+    <value>你好！我叫巴兹，是仓库管理员。无论你去哪里，我都能帮上忙。尽管把你的物品寄放在我这里吧。</value>
+  </data>
+  <data name="Text_3" xml:space="preserve">
+    <value>许多冒险者都告诉我，竖琴的声音能抚慰人心、消除疲劳。你需要我的帮助吗？</value>
+  </data>
+  <data name="Text_4" xml:space="preserve">
+    <value>你好！我叫巴兹，是仓库管理员。无论你去哪里，我都能帮上忙。尽管把你的物品寄放在我这里吧。</value>
+  </data>
+  <data name="Text_5" xml:space="preserve">
+    <value>你带够钱了吗？没有钱，我就无法合成物品，因为我需要钱来继续我的研究。明白吗？你想知道需要多少钱吗？</value>
+  </data>
+  <data name="Text_6" xml:space="preserve">
+    <value>欢迎来到奇迹大陆！在奇迹大陆旅行时如果需要任何帮助，请按 F1 键。</value>
+  </data>
+  <data name="Text_7" xml:space="preserve">
+    <value>你第一次来勇者大陆吗？从喷泉前面的东南出口出去，试着猎杀幼龙或蜘蛛吧。西北边的骷髅太危险了。</value>
+  </data>
+  <data name="Text_8" xml:space="preserve">
+    <value>欢迎来到仙踪林。如果你是第一次来，穿过仓库守卫，前往南边出口。试着猎杀蝎子、哥布林这类低等级怪物吧。</value>
+  </data>
+  <data name="Text_9" xml:space="preserve">
+    <value>如果你需要奇迹大陆的详细指南，请查看 http://muonline.webzen.net</value>
+  </data>
+  <data name="Text_50" xml:space="preserve">
+    <value>据说记载着奇迹大陆第一位皇帝穆伦的《皇帝之书》，曾在失落之塔、亚特兰蒂斯和地下城一带出现。</value>
+  </data>
+  <data name="Answer_50_Slot_0" xml:space="preserve">
+    <value>我都不知道还有这种东西……</value>
+  </data>
+  <data name="Text_51" xml:space="preserve">
+    <value>你献给神的供品还不够。如果你献上 1,000,000 金币，我就告诉你神谕。</value>
+  </data>
+  <data name="Answer_51_Slot_0" xml:space="preserve">
+    <value>我会带着 1,000,000 金币回来的。</value>
+  </data>
+  <data name="Text_52" xml:space="preserve">
+    <value>据说记载着统一奇迹大陆的第一位皇帝穆伦的《皇帝之书》，曾在失落之塔、亚特兰蒂斯和地下城一带出现。</value>
+  </data>
+  <data name="Answer_52_Slot_0" xml:space="preserve">
+    <value>再多告诉我一些。</value>
+  </data>
+  <data name="Text_53" xml:space="preserve">
+    <value>《皇帝之书》被一股强大的力量包裹着。任何读过它的人，都会得到那股强大力量的祝福。</value>
+  </data>
+  <data name="Answer_53_Slot_0" xml:space="preserve">
+    <value>请再讲一遍这个故事。</value>
+  </data>
+  <data name="Answer_53_Slot_1" xml:space="preserve">
+    <value>我去寻找它。</value>
+  </data>
+  <data name="Answer_53_Slot_2" xml:space="preserve">
+    <value>我不感兴趣。</value>
+  </data>
+  <data name="Text_54" xml:space="preserve">
+    <value>去寻找《皇帝之书》吧。读过它之后，你将获得强大的力量。</value>
+  </data>
+  <data name="Answer_54_Slot_0" xml:space="preserve">
+    <value>我去寻找它。</value>
+  </data>
+  <data name="Text_55" xml:space="preserve">
+    <value>你找到《皇帝之书》了！你看，奇迹帝国第一位皇帝穆伦统一大陆的纪念，被以魔法的力量记录在了这里。拥有《皇帝之书》的人，将获得强大的力量。</value>
+  </data>
+  <data name="Answer_55_Slot_0" xml:space="preserve">
+    <value>告诉我这份记录的内容。</value>
+  </data>
+  <data name="Text_56" xml:space="preserve">
+    <value>第一位皇帝穆伦的历史记录中，记载着穆伦战胜所有诸侯、由此将大陆统一为奇迹帝国，并带来和平的纪念。</value>
+  </data>
+  <data name="Answer_56_Slot_0" xml:space="preserve">
+    <value>请继续讲。</value>
+  </data>
+  <data name="Text_57" xml:space="preserve">
+    <value>穆伦是终结了塞克纽姆入侵给人们带来混乱的三位英雄之一。</value>
+  </data>
+  <data name="Answer_57_Slot_0" xml:space="preserve">
+    <value>讲讲前面的故事。</value>
+  </data>
+  <data name="Answer_57_Slot_1" xml:space="preserve">
+    <value>请继续讲。</value>
+  </data>
+  <data name="Text_58" xml:space="preserve">
+    <value>可能会找到一些魔法宝物，它们被称为“断剑”、“精灵之泪”和“法师之魂”。“断剑”是剑士们献上的，象征着他们的勇敢、忠诚，以及对繁荣的祝愿。</value>
+  </data>
+  <data name="Answer_58_Slot_0" xml:space="preserve">
+    <value>讲讲前面的故事。</value>
+  </data>
+  <data name="Answer_58_Slot_1" xml:space="preserve">
+    <value>请继续讲。</value>
+  </data>
+  <data name="Text_59" xml:space="preserve">
+    <value>“法师之魂”是魔法师们献上的，象征着他们誓言将自己的力量用于帝国的和平与自由。奇迹历 10 年，和平纪念记录摘录……</value>
+  </data>
+  <data name="Answer_59_Slot_0" xml:space="preserve">
+    <value>讲讲前面的故事。</value>
+  </data>
+  <data name="Answer_59_Slot_1" xml:space="preserve">
+    <value>原来是这样……</value>
+  </data>
+  <data name="Text_60" xml:space="preserve">
+    <value>如果你读过《皇帝之书》，就去寻找古代剑士在和平纪念仪式上使用过的“断剑”吧。据我所知，一些剑士曾在亚特兰蒂斯、失落之塔和塔尔坎找到过它。</value>
+  </data>
+  <data name="Answer_60_Slot_0" xml:space="preserve">
+    <value>我去寻找它。</value>
+  </data>
+  <data name="Answer_60_Slot_1" xml:space="preserve">
+    <value>我放弃。</value>
+  </data>
+  <data name="Text_61" xml:space="preserve">
+    <value>那些地方处处潜藏着危险，“断剑”也不容易被发现。但如果你找到了它，新的力量就会赐予你！找到“断剑”后，回到我这里来。</value>
+  </data>
+  <data name="Answer_61_Slot_0" xml:space="preserve">
+    <value>我一定会找到它并带回来。</value>
+  </data>
+  <data name="Text_62" xml:space="preserve">
+    <value>勇敢的剑士，你找到“断剑”了！奇迹大陆统一之后，第一位皇帝穆伦折断了他的剑“天启”，以此象征他希望战争永不再起的心愿。</value>
+  </data>
+  <data name="Answer_62_Slot_0" xml:space="preserve">
+    <value>再多告诉我一些。</value>
+  </data>
+  <data name="Text_63" xml:space="preserve">
+    <value>战争之后，希望成为骑士的剑士们开始寻找古代的“断剑”，以证明自己的勇敢。</value>
+  </data>
+  <data name="Answer_63_Slot_0" xml:space="preserve">
+    <value>原来是这样！</value>
+  </data>
+  <data name="Text_64" xml:space="preserve">
+    <value>你读过《皇帝之书》了吧。那么你一定知道《皇帝之书》中记载的 3 件宝物。去寻找古代精灵以精神之力制成的水晶“精灵之泪”吧。</value>
+  </data>
+  <data name="Answer_64_Slot_0" xml:space="preserve">
+    <value>请再多告诉我一些。</value>
+  </data>
+  <data name="Text_65" xml:space="preserve">
+    <value>那个地方非常危险，“精灵之泪”也极难找到。但如果你找到了“精灵之泪”，新的力量就会赐予你。现在，去寻找“精灵之泪”，然后回到我这里来。</value>
+  </data>
+  <data name="Answer_65_Slot_0" xml:space="preserve">
+    <value> 我去寻找‘{item:14,25}’！</value>
+  </data>
+  <data name="Text_66" xml:space="preserve">
+    <value>你找到“精灵之泪”了！战争之后，精灵女王露涅蒂尔对精神之石施展魔法，制成了这颗泪石，好让精灵们能够召唤女神的力量，壮大自身。</value>
+  </data>
+  <data name="Answer_66_Slot_0" xml:space="preserve">
+    <value>请继续讲。</value>
+  </data>
+  <data name="Text_67" xml:space="preserve">
+    <value>你读过《皇帝之书》了吧。那么你一定知道其中记载的 3 件宝物。</value>
+  </data>
+  <data name="Answer_67_Slot_0" xml:space="preserve">
+    <value>请继续讲。</value>
+  </data>
+  <data name="Text_68" xml:space="preserve">
+    <value>凭你的力量，我相信你一定能找到“法师之魂”。现在去寻找“法师之魂”，找到之后回到我这里来。</value>
+  </data>
+  <data name="Answer_68_Slot_0" xml:space="preserve">
+    <value>我这就去寻找“法师之魂”。</value>
+  </data>
+  <data name="Text_69" xml:space="preserve">
+    <value>我就知道你能找到“法师之魂”！阿尔卡最伟大的法师埃特拉穆担心弱小的剑士会在昆顿的攻击下动摇，于是制成了这块守护灵魂的魔法石。</value>
+  </data>
+  <data name="Answer_69_Slot_0" xml:space="preserve">
+    <value>请再多告诉我一些。</value>
+  </data>
+  <data name="Text_70" xml:space="preserve">
+    <value>拥有这块魔法石的魔法师，就会成为魔导师。</value>
+  </data>
+  <data name="Answer_70_Slot_0" xml:space="preserve">
+    <value>我现在是魔导师了！</value>
+  </data>
+  <data name="Text_71" xml:space="preserve">
+    <value>你献给神的供品还不够。如果你献上 2,000,000 金币，我就告诉你神谕。</value>
+  </data>
+  <data name="Answer_71_Slot_0" xml:space="preserve">
+    <value>我会带着 2,000,000 金币回来的。</value>
+  </data>
+  <data name="Text_72" xml:space="preserve">
+    <value>凭借你坚强的意志和力量，新的力量已经赐予你。愿卢加德的恩典时刻与你同在。</value>
+  </data>
+  <data name="Answer_72_Slot_0" xml:space="preserve">
+    <value>愿神的恩典与你同在……</value>
+  </data>
+  <data name="Text_73" xml:space="preserve">
+    <value>你已经拥有了强大的力量。我这里没有给你的神谕。</value>
+  </data>
+  <data name="Answer_73_Slot_0" xml:space="preserve">
+    <value>我以后再来。</value>
+  </data>
+  <data name="Text_74" xml:space="preserve">
+    <value>等你变得更强之后再回来吧。</value>
+  </data>
+  <data name="Answer_74_Slot_0" xml:space="preserve">
+    <value>等我变强之后，我会回来的。</value>
+  </data>
+  <data name="Text_75" xml:space="preserve">
+    <value>如果你已经成长为一名强大的战士，你就能够找到它。</value>
+  </data>
+  <data name="Answer_75_Slot_0" xml:space="preserve">
+    <value>请继续讲。</value>
+  </data>
+  <data name="Text_76" xml:space="preserve">
+    <value>从那时起便诞生了一个习俗：希望成为骑士的剑士会折断自己的剑，以此象征他们誓言永不以不义之举挥剑。</value>
+  </data>
+  <data name="Answer_76_Slot_0" xml:space="preserve">
+    <value>再多告诉我一些。</value>
+  </data>
+  <data name="Text_77" xml:space="preserve">
+    <value>一些富有冒险精神的精灵说，曾在失落之塔、亚特兰蒂斯和塔尔坎见过它们。</value>
+  </data>
+  <data name="Answer_77_Slot_0" xml:space="preserve">
+    <value>‘我去寻找它！’</value>
+  </data>
+  <data name="Answer_77_Slot_1" xml:space="preserve">
+    <value>我不想去那种地方。</value>
+  </data>
+  <data name="Text_78" xml:space="preserve">
+    <value>这被称为“精灵之泪”，找到这块石头的弓箭手将成为圣射手，能够召唤精灵女神的力量。</value>
+  </data>
+  <data name="Answer_78_Slot_0" xml:space="preserve">
+    <value>我成为圣射手了！</value>
+  </data>
+  <data name="Text_79" xml:space="preserve">
+    <value>既然你已经找到了《皇帝之书》和“断剑”，从现在起，你将被称作骑士。</value>
+  </data>
+  <data name="Answer_79_Slot_0" xml:space="preserve">
+    <value>我成为骑士了！</value>
+  </data>
+  <data name="Text_80" xml:space="preserve">
+    <value>帝国统一之后，人们向皇帝宣誓效忠。作为忠诚象征献上的一些宝物如下。</value>
+  </data>
+  <data name="Answer_80_Slot_0" xml:space="preserve">
+    <value>讲讲前面的故事。</value>
+  </data>
+  <data name="Answer_80_Slot_1" xml:space="preserve">
+    <value>请继续讲。</value>
+  </data>
+  <data name="Text_81" xml:space="preserve">
+    <value>“精灵之泪”是精灵们献上的信物，象征着他们誓言要增强精灵与人类的力量。</value>
+  </data>
+  <data name="Answer_81_Slot_0" xml:space="preserve">
+    <value>讲讲前面的故事。</value>
+  </data>
+  <data name="Answer_81_Slot_1" xml:space="preserve">
+    <value>请继续讲。</value>
+  </data>
+  <data name="Text_82" xml:space="preserve">
+    <value>去寻找“法师之魂”吧。据古代魔法师所说，它最后一次出现在失落之塔、亚特兰蒂斯和塔尔坎一带。</value>
+  </data>
+  <data name="Answer_82_Slot_0" xml:space="preserve">
+    <value>我去寻找它</value>
+  </data>
+  <data name="Answer_82_Slot_1" xml:space="preserve">
+    <value>我以后再来。</value>
+  </data>
+  <data name="Text_90" xml:space="preserve">
+    <value>你已经读完了《皇帝诏书》。但你知道穆伦与召唤术师首领塞梅登之间的秘密契约吗？作为将埃尔贝划归帝国管辖的交换，穆伦得到了一样东西的承诺。</value>
+  </data>
+  <data name="Answer_90_Slot_0" xml:space="preserve">
+    <value>继续听下去。</value>
+  </data>
+  <data name="Text_91" xml:space="preserve">
+    <value>奇迹大陆拥有一个由召唤术师监管的世界次元之门。而塞梅登曾将“深渊之眼”作为承诺的信物交出。请去把“深渊之眼”带回来。</value>
+  </data>
+  <data name="Answer_91_Slot_0" xml:space="preserve">
+    <value>接受请求</value>
+  </data>
+  <data name="Answer_91_Slot_1" xml:space="preserve">
+    <value>拒绝请求</value>
+  </data>
+  <data name="Text_92" xml:space="preserve">
+    <value>我听说“深渊之眼”曾在亚特兰蒂斯、失落之塔和塔尔坎一带被发现。一找到“深渊之眼”，就尽快带回来。</value>
+  </data>
+  <data name="Answer_92_Slot_0" xml:space="preserve">
+    <value>讲完这个故事</value>
+  </data>
+  <data name="Text_93" xml:space="preserve">
+    <value>你找到“深渊之眼”了。据说它是由现实世界中不存在的元素构成的物体。它来自现世之前的世界，记忆也随之归来。</value>
+  </data>
+  <data name="Answer_93_Slot_0" xml:space="preserve">
+    <value>继续听下去。</value>
+  </data>
+  <data name="Text_94" xml:space="preserve">
+    <value>“深渊之眼”对我有着特殊的意义，因为我监管着这个世界的次元，并通过次元进行沟通。如果你带回了“深渊之眼”，我将以你的次元监管者塞梅登之名，赐予你召唤导师的称号。</value>
+  </data>
+  <data name="Answer_94_Slot_0" xml:space="preserve">
+    <value>授予召唤导师称号</value>
+  </data>
+  <data name="Text_100" xml:space="preserve">
+    <value>要获得穆伦的祝福与力量，需要一件名为“荣耀之戒”的传说宝物。它再次在我们的土地上显现了。但你还没有准备好。等你更有经验之后再来吧。</value>
+  </data>
+  <data name="Answer_100_Slot_0" xml:space="preserve">
+    <value>那我需要做什么？</value>
+  </data>
+  <data name="Text_101" xml:space="preserve">
+    <value>要在这次任务中活下来，需要更多的经验。按照失落帝国的试炼，等你升到 220 级之后再回来吧。</value>
+  </data>
+  <data name="Answer_101_Slot_0" xml:space="preserve">
+    <value>等时机到了，我会回来的。</value>
+  </data>
+  <data name="Text_102" xml:space="preserve">
+    <value>要获得穆伦的祝福与力量，需要一件名为“荣耀之戒”的传说宝物。它再次在我们的土地上显现了。</value>
+  </data>
+  <data name="Answer_102_Slot_0" xml:space="preserve">
+    <value>我想听听详情。</value>
+  </data>
+  <data name="Text_103" xml:space="preserve">
+    <value>拥有“荣耀之戒”的人将获得穆伦的祝福。据说它可以在大海对岸的沙漠中找到。</value>
+  </data>
+  <data name="Answer_103_Slot_0" xml:space="preserve">
+    <value>为什么会这样？</value>
+  </data>
+  <data name="Text_104" xml:space="preserve">
+    <value>那里的怪物相当强大。戒指就在它们手中。</value>
+  </data>
+  <data name="Answer_104_Slot_0" xml:space="preserve">
+    <value>请再讲一遍这个故事。</value>
+  </data>
+  <data name="Answer_104_Slot_1" xml:space="preserve">
+    <value>我来试试。</value>
+  </data>
+  <data name="Answer_104_Slot_2" xml:space="preserve">
+    <value>我还没准备好。</value>
+  </data>
+  <data name="Text_105" xml:space="preserve">
+    <value>“荣耀之戒”也许就在比你想象中更近的地方。当你得到它时，你一定会感受到自己力量的变化。但这绝非易事。</value>
+  </data>
+  <data name="Answer_105_Slot_0" xml:space="preserve">
+    <value>我会带着它回来的。</value>
+  </data>
+  <data name="Text_108" xml:space="preserve">
+    <value>这确实是“荣耀之戒”。它散发着神秘的光晕，比我想象的还要耀眼。这枚戒指蕴藏着你无法想象的传说。它在你手中，真是一份祝福。</value>
+  </data>
+  <data name="Answer_108_Slot_0" xml:space="preserve">
+    <value>原来如此。</value>
+  </data>
+  <data name="Text_109" xml:space="preserve">
+    <value>据说这枚戒指能让生命复苏，并赐予永恒的青春。但它只对拥有驾驭其力量之力的英雄有效。</value>
+  </data>
+  <data name="Answer_109_Slot_0" xml:space="preserve">
+    <value>为什么？</value>
+  </data>
+  <data name="Text_110" xml:space="preserve">
+    <value>因为阿尔卡的法师埃特拉穆施展了法术，以防邪恶势力利用它。而这枚戒指说，你正是适合它的人。</value>
+  </data>
+  <data name="Answer_110_Slot_0" xml:space="preserve">
+    <value>是这样吗？</value>
+  </data>
+  <data name="Text_111" xml:space="preserve">
+    <value>“荣耀之戒”是在预言书《塞克罗米孔》以不朽金属制成时一同打造的。两者一直被视为圣物，但在副指挥官盖恩叛乱时被夺走，从此下落不明。</value>
+  </data>
+  <data name="Answer_111_Slot_0" xml:space="preserve">
+    <value>真的吗？！</value>
+  </data>
+  <data name="Text_112" xml:space="preserve">
+    <value>既然“荣耀之戒”已经找到，你作为战士将能成长得更强。</value>
+  </data>
+  <data name="Answer_112_Slot_0" xml:space="preserve">
+    <value>我感到自己的能力在提升！</value>
+  </data>
+  <data name="Text_113" xml:space="preserve">
+    <value>你将成长为远胜从前的存在。请将你的力量用于我们帝国的和平。</value>
+  </data>
+  <data name="Answer_113_Slot_0" xml:space="preserve">
+    <value>我会的。</value>
+  </data>
+  <data name="Text_114" xml:space="preserve">
+    <value>你已经拥有了神圣的力量。</value>
+  </data>
+  <data name="Answer_114_Slot_0" xml:space="preserve">
+    <value>我以后再来。</value>
+  </data>
+  <data name="Text_115" xml:space="preserve">
+    <value>据说能赋予战士新力量的“暗黑石”，已在奇迹大陆上被发现。然而，你还没有准备好使用那股力量。等你准备好了再来吧。</value>
+  </data>
+  <data name="Answer_115_Slot_0" xml:space="preserve">
+    <value>等我准备好了，我会回来的。</value>
+  </data>
+  <data name="Text_116" xml:space="preserve">
+    <value>为了获得完整的力量，你需要准备好记录着穆伦皇帝历史事实的《皇帝之书》。去冰风谷找“塞维娜”吧。</value>
+  </data>
+  <data name="Answer_116_Slot_0" xml:space="preserve">
+    <value>等我准备好了，我会回来的。</value>
+  </data>
+  <data name="Text_117" xml:space="preserve">
+    <value>你未能成为骑士。等你通过“荣耀之戒”获得新的力量之后再回来吧。</value>
+  </data>
+  <data name="Answer_117_Slot_0" xml:space="preserve">
+    <value>等我准备好了，我会回来的。</value>
+  </data>
+  <data name="Text_118" xml:space="preserve">
+    <value>你必须向诸神献上 3,000,000 金币，以使这次任务神圣化。你的金币还不够</value>
+  </data>
+  <data name="Answer_118_Slot_0" xml:space="preserve">
+    <value>我会带着 3,000,000 金币回来的。</value>
+  </data>
+  <data name="Text_119" xml:space="preserve">
+    <value>你献给神的供品还不够。如果你献上 2,000,000 金币，我就告诉你神谕。</value>
+  </data>
+  <data name="Answer_119_Slot_0" xml:space="preserve">
+    <value>我会带着 2,000,000 金币回来</value>
+  </data>
+  <data name="Text_130" xml:space="preserve">
+    <value>这确实是“荣耀之戒”。看看它闪耀的光芒。这枚戒指蕴藏着你无法想象的岁月与传说。你能找到它，真是一份祝福！</value>
+  </data>
+  <data name="Answer_130_Slot_0" xml:space="preserve">
+    <value>听到这个我很惊讶！</value>
+  </data>
+  <data name="Text_131" xml:space="preserve">
+    <value>是的，据说这枚戒指拥有让死者复生、赐予永恒青春的力量。只有在能够掌控戒指力量的真正英雄手中，它才能发挥出最佳效果。</value>
+  </data>
+  <data name="Answer_131_Slot_0" xml:space="preserve">
+    <value>为什么会这样？</value>
+  </data>
+  <data name="Text_132" xml:space="preserve">
+    <value>因为阿尔卡的法师埃特拉穆对它施了法术，以免它落入坏人手中。但看来你正是合适的人选！</value>
+  </data>
+  <data name="Answer_132_Slot_0" xml:space="preserve">
+    <value>是这样吗！</value>
+  </data>
+  <data name="Text_133" xml:space="preserve">
+    <value>“荣耀之戒”是在预言书《塞克罗米孔》以不朽金属制成时一同打造的。两者一直被视为圣物，但在副指挥官盖恩叛乱时被夺走，从此下落不明。</value>
+  </data>
+  <data name="Answer_133_Slot_0" xml:space="preserve">
+    <value>是这样吗！</value>
+  </data>
+  <data name="Text_134" xml:space="preserve">
+    <value>既然“荣耀之戒”已经找到，你作为战士将能成长得更强。</value>
+  </data>
+  <data name="Answer_134_Slot_0" xml:space="preserve">
+    <value>我感到自己的能力在提升！</value>
+  </data>
+  <data name="Text_135" xml:space="preserve">
+    <value>如果你想获得新的力量，请仔细听我说。据说能赋予战士新力量的“暗黑石”，已在奇迹大陆上被发现。</value>
+  </data>
+  <data name="Answer_135_Slot_0" xml:space="preserve">
+    <value>我想听听详情。</value>
+  </data>
+  <data name="Text_136" xml:space="preserve">
+    <value>有了“暗黑石”，你就能掌握一种新的能力。这绝非易事，但既然你能够得到“荣耀之戒”，对你来说也许是可能的。</value>
+  </data>
+  <data name="Answer_136_Slot_0" xml:space="preserve">
+    <value>我需要做什么？</value>
+  </data>
+  <data name="Text_137" xml:space="preserve">
+    <value>传闻说你可以在塔尔坎和天空之城找到这块石头。小心那些怪物。拥有这块石头的怪物，只会对拥有特殊能力的人作出反应。</value>
+  </data>
+  <data name="Answer_137_Slot_0" xml:space="preserve">
+    <value>请再讲一遍这个故事。</value>
+  </data>
+  <data name="Answer_137_Slot_1" xml:space="preserve">
+    <value>那我来试试！</value>
+  </data>
+  <data name="Answer_137_Slot_2" xml:space="preserve">
+    <value>我还没有信心。</value>
+  </data>
+  <data name="Text_138" xml:space="preserve">
+    <value>“暗黑石”此刻正在呼唤你。把它握在手中，你一定会获得前所未有的力量，但许多其他战士也在拼命寻找这块石头。</value>
+  </data>
+  <data name="Answer_138_Slot_0" xml:space="preserve">
+    <value>我会带着“暗黑石”回来的。</value>
+  </data>
+  <data name="Text_139" xml:space="preserve">
+    <value>原来你找到“暗黑石”了。据记载，这块石头是曾在诸神与撒旦之战中战斗的英雄“贝内洛佩”干涸的鲜血。</value>
+  </data>
+  <data name="Answer_139_Slot_0" xml:space="preserve">
+    <value>再多告诉我一些。</value>
+  </data>
+  <data name="Text_140" xml:space="preserve">
+    <value>贝内洛佩出身于骑士血脉。在战争中战败后，他修炼了新的魔法与战斗技能。这些技能已被悄悄传授给拥有骑士血脉的战士，以对抗昆顿的强大力量。</value>
+  </data>
+  <data name="Answer_140_Slot_0" xml:space="preserve">
+    <value>所以……</value>
+  </data>
+  <data name="Text_141" xml:space="preserve">
+    <value>是的，战士的鲜血在你体内流淌。因此，贝内洛佩的力量将通过暗黑石赐予你。</value>
+  </data>
+  <data name="Answer_141_Slot_0" xml:space="preserve">
+    <value>我获得新的力量了！</value>
+  </data>
+  <data name="Text_142" xml:space="preserve">
+    <value>你已经通过“荣耀之戒”获得了新的力量。但有一件事你还不知道。</value>
+  </data>
+  <data name="Answer_142_Slot_0" xml:space="preserve">
+    <value>是什么事？</value>
+  </data>
+  <data name="Text_143" xml:space="preserve">
+    <value>你也许能够获得新的力量。与“荣耀之戒”一同被视为圣物的传说宝物“暗黑石”，正在呼唤你。</value>
+  </data>
+  <data name="Answer_143_Slot_0" xml:space="preserve">
+    <value>这真令人难以置信！</value>
+  </data>
+  <data name="Text_144" xml:space="preserve">
+    <value>光明之神卢加德有一件事想拜托你。然而，你还没有资格。我建议你等变得更强之后再来。</value>
+  </data>
+  <data name="Answer_144_Slot_0" xml:space="preserve">
+    <value>等我变强之后，我会回来的。</value>
+  </data>
+  <data name="Text_145" xml:space="preserve">
+    <value> 光明之神卢加德有一件事想拜托你。然而，你还没有资格。请等你完成之前的任务之后再来。</value>
+  </data>
+  <data name="Answer_145_Slot_0" xml:space="preserve">
+    <value>等我完成之后，我会回来的。</value>
+  </data>
+  <data name="Text_146" xml:space="preserve">
+    <value>你的金币不够。你可以向卢加德献上 5,000,000 金币，以申请这次任务。</value>
+  </data>
+  <data name="Answer_146_Slot_0" xml:space="preserve">
+    <value>等我准备好了，我会回来的。</value>
+  </data>
+  <data name="Text_147" xml:space="preserve">
+    <value> 光明之神卢加德有一件事想拜托你。</value>
+  </data>
+  <data name="Answer_147_Slot_0" xml:space="preserve">
+    <value>是什么事？</value>
+  </data>
+  <data name="Text_148" xml:space="preserve">
+    <value> 卢加德请你寻找能够对抗巴尔加斯对奇迹大陆新威胁的英雄。</value>
+  </data>
+  <data name="Answer_148_Slot_0" xml:space="preserve">
+    <value>继续听下去。</value>
+  </data>
+  <data name="Text_149" xml:space="preserve">
+    <value>我们了解到巴尔加斯的军队正通过狼魂要塞向奇迹大陆进犯，但整个事件还没有确切的解读。</value>
+  </data>
+  <data name="Answer_149_Slot_0" xml:space="preserve">
+    <value>继续听下去。</value>
+  </data>
+  <data name="Text_150" xml:space="preserve">
+    <value>我们正在努力理解卢加德对我们的信任意味着什么，但由于能力不足，仍然感到困难。</value>
+  </data>
+  <data name="Answer_150_Slot_0" xml:space="preserve">
+    <value>继续听下去。</value>
+  </data>
+  <data name="Text_151" xml:space="preserve">
+    <value>我相信你们正是能为我们提供帮助的人。你们有兴趣与我们合作吗？</value>
+  </data>
+  <data name="Answer_151_Slot_0" xml:space="preserve">
+    <value>再听一遍。</value>
+  </data>
+  <data name="Answer_151_Slot_1" xml:space="preserve">
+    <value>接受请求</value>
+  </data>
+  <data name="Answer_151_Slot_2" xml:space="preserve">
+    <value>拒绝请求</value>
+  </data>
+  <data name="Text_152" xml:space="preserve">
+    <value>为了帮助我们，你必须对抗巴尔加斯的军队。在开始之前，我需要确认你是否拥有足以胜任这次任务的力量。</value>
+  </data>
+  <data name="Answer_152_Slot_0" xml:space="preserve">
+    <value>继续听下去。</value>
+  </data>
+  <data name="Text_153" xml:space="preserve">
+    <value>消灭盘踞在塔尔坎、艾达和天空之城的死亡光束骑士、地狱魔王和黑凤凰，并分别带回 3 件证据。</value>
+  </data>
+  <data name="Answer_153_Slot_0" xml:space="preserve">
+    <value>讲完这个故事</value>
+  </data>
+  <data name="Text_154" xml:space="preserve">
+    <value>恭喜你，你已经完成了任务。这是为你的辛劳准备的一点小东西。</value>
+  </data>
+  <data name="Answer_154_Slot_0" xml:space="preserve">
+    <value>继续听下去。</value>
+  </data>
+  <data name="Text_155" xml:space="preserve">
+    <value>巴尔加斯本身就是巨大的威胁，因为他与巫术女王埃蕾西亚合作，给这个世界带来了如此的危险</value>
+  </data>
+  <data name="Answer_155_Slot_0" xml:space="preserve">
+    <value>继续听下去。</value>
+  </data>
+  <data name="Text_156" xml:space="preserve">
+    <value>我们预测，巴尔加斯正试图以他的邪恶巫术军队，对奇迹大陆发动新的威胁。</value>
+  </data>
+  <data name="Answer_156_Slot_0" xml:space="preserve">
+    <value>讲完这个故事</value>
+  </data>
+  <data name="Text_157" xml:space="preserve">
+    <value>你的资金不够。请向卢加德献上 7,000,000 金币，以申请这次任务。</value>
+  </data>
+  <data name="Answer_157_Slot_0" xml:space="preserve">
+    <value>等我准备好了，我会回来的。</value>
+  </data>
+  <data name="Text_158" xml:space="preserve">
+    <value>欢迎，你现在真的已经准备好帮助我们了。</value>
+  </data>
+  <data name="Answer_158_Slot_0" xml:space="preserve">
+    <value>你需要什么帮助？</value>
+  </data>
+  <data name="Text_159" xml:space="preserve">
+    <value>嗯，根据我们的情报，巴尔加斯已经建立了一个名为兵营的地方。卢加德的 12 位使徒认为，这是来自巴尔加斯的新威胁。</value>
+  </data>
+  <data name="Answer_159_Slot_0" xml:space="preserve">
+    <value>继续听下去。</value>
+  </data>
+  <data name="Text_160" xml:space="preserve">
+    <value>关于“兵营”的确切情报，促使人们进入兵营区域，以削弱巴尔加斯军队进一步发展的威胁。</value>
+  </data>
+  <data name="Answer_160_Slot_0" xml:space="preserve">
+    <value>继续听下去。</value>
+  </data>
+  <data name="Text_161" xml:space="preserve">
+    <value>幸运的是，卢加德的守护能帮助找到进入巴尔加斯兵营的道路。进入该区域，消灭士兵并获取准确情报。你能把相应的数据带回来吗？</value>
+  </data>
+  <data name="Answer_161_Slot_0" xml:space="preserve">
+    <value>再听一遍。</value>
+  </data>
+  <data name="Answer_161_Slot_1" xml:space="preserve">
+    <value>接受请求</value>
+  </data>
+  <data name="Answer_161_Slot_2" xml:space="preserve">
+    <value>拒绝请求</value>
+  </data>
+  <data name="Text_162" xml:space="preserve">
+    <value>前往狼魂要塞地区的北部墓地，找到从巴尔加斯兵营逃出的士兵。卢加德的祝福使他拥有了智慧。他自称狼人守卫。</value>
+  </data>
+  <data name="Answer_162_Slot_0" xml:space="preserve">
+    <value>继续听下去。</value>
+  </data>
+  <data name="Text_163" xml:space="preserve">
+    <value>他会带你前往巴尔加斯兵营。进入该区域，消灭兵营中至少 10 只怪物。</value>
+  </data>
+  <data name="Answer_163_Slot_0" xml:space="preserve">
+    <value>讲完这个故事</value>
+  </data>
+  <data name="Text_164" xml:space="preserve">
+    <value>你已经安全完成了任务。我感谢你的辛劳与坚强的意志。</value>
+  </data>
+  <data name="Answer_164_Slot_0" xml:space="preserve">
+    <value>继续说下去。</value>
+  </data>
+  <data name="Text_165" xml:space="preserve">
+    <value>你带来的情报以及消灭的所有怪物，为奇迹大陆和狼魂要塞的和平提供了巨大的帮助。</value>
+  </data>
+  <data name="Answer_165_Slot_0" xml:space="preserve">
+    <value>讲完这个故事</value>
+  </data>
+  <data name="Text_166" xml:space="preserve">
+    <value>你还没有资格。去拜访警卫马伦，等你完全具备这次任务的资格之后再回来。</value>
+  </data>
+  <data name="Answer_166_Slot_0" xml:space="preserve">
+    <value>讲完这个故事。</value>
+  </data>
+  <data name="Text_167" xml:space="preserve">
+    <value>你的资金不够。请向卢加德献上 10,000,000 金币，以申请这次任务。</value>
+  </data>
+  <data name="Answer_167_Slot_0" xml:space="preserve">
+    <value>等我准备好了，我会回来的。</value>
+  </data>
+  <data name="Text_168" xml:space="preserve">
+    <value>你主动的勇气已经向我们所有人展现了巨大的希望。</value>
+  </data>
+  <data name="Answer_168_Slot_0" xml:space="preserve">
+    <value>继续听下去。</value>
+  </data>
+  <data name="Text_169" xml:space="preserve">
+    <value>巴尔加斯已经躲藏到一个单独的地方，以恢复他疲惫的身体。</value>
+  </data>
+  <data name="Answer_169_Slot_0" xml:space="preserve">
+    <value>继续听下去。</value>
+  </data>
+  <data name="Text_170" xml:space="preserve">
+    <value>为了遵循卢加德托付的使命，必须找到巴尔加斯的确切位置，并消灭正在训练的军队。</value>
+  </data>
+  <data name="Answer_170_Slot_0" xml:space="preserve">
+    <value>继续听下去。</value>
+  </data>
+  <data name="Text_171" xml:space="preserve">
+    <value>遵循卢加德使命的最后一项任务，包含一场巨大而艰难的考验。你还有兴趣吗？</value>
+  </data>
+  <data name="Answer_171_Slot_0" xml:space="preserve">
+    <value>再听一遍。</value>
+  </data>
+  <data name="Answer_171_Slot_1" xml:space="preserve">
+    <value>接受请求</value>
+  </data>
+  <data name="Answer_171_Slot_2" xml:space="preserve">
+    <value>拒绝请求</value>
+  </data>
+  <data name="Text_172" xml:space="preserve">
+    <value>通过巴尔加斯兵营北端的大门进入内部；我们会事先把地方准备好。</value>
+  </data>
+  <data name="Answer_172_Slot_0" xml:space="preserve">
+    <value>讲完这个故事</value>
+  </data>
+  <data name="Text_173" xml:space="preserve">
+    <value>恭喜你，你已经通过了卢加德的最后考验。从现在起，他的祝福将无论你去哪里都与你同在。</value>
+  </data>
+  <data name="Answer_173_Slot_0" xml:space="preserve">
+    <value>继续听下去。</value>
+  </data>
+  <data name="Text_174" xml:space="preserve">
+    <value>你的辛劳已经换来了奇迹大陆和狼魂要塞免于巴尔加斯新威胁的和平。我深深感谢你的帮助。</value>
+  </data>
+  <data name="Answer_174_Slot_0" xml:space="preserve">
+    <value>讲完这个故事</value>
+  </data>
+</root>
