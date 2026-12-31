@@ -1,0 +1,157 @@
+diff --git a/src/bin/Data/Interface/RmlUi/themes/legacy/my_inventory.rcss b/src/bin/Data/Interface/RmlUi/themes/legacy/my_inventory.rcss
+index 24c9946..54ab613 100644
+--- a/src/bin/Data/Interface/RmlUi/themes/legacy/my_inventory.rcss
++++ b/src/bin/Data/Interface/RmlUi/themes/legacy/my_inventory.rcss
+@@ -185,3 +185,21 @@
+ /* The grid's clicks are native (CInventoryCtrl), so the placed panel takes no pointer events; its
+    controls take their own. */
+ #panel.slot-placed { pointer-events: none; }
++
++/* Zhang custom sort button: title-row text button (button row below is full). */
++.inv-btn-sort {
++	position: absolute;
++	left: 148px;
++	top: 8px;
++	width: 38px;
++	height: 18px;
++	text-align: center;
++	font-size: 12px;
++	font-weight: bold;
++	color: #ffcc1a;
++	background-color: #3a2a18;
++	border: 1px #8a6a2a;
++	cursor: pointer;
++	pointer-events: auto;
++}
++.inv-btn-sort:hover { filter: brightness(1.3); }
+diff --git a/src/bin/Data/Interface/RmlUi/themes/legacy/my_inventory.rml b/src/bin/Data/Interface/RmlUi/themes/legacy/my_inventory.rml
+index d6adeec..83c4e0a 100644
+--- a/src/bin/Data/Interface/RmlUi/themes/legacy/my_inventory.rml
++++ b/src/bin/Data/Interface/RmlUi/themes/legacy/my_inventory.rml
+@@ -73,6 +73,7 @@
+ 		     data-event-click="my_inventory_myshop_click" data-attr-data-hint="myshop_tooltip"></div>
+ 
+ 		<div id="btn_expand" class="inv-btn inv-btn-expand" data-event-click="my_inventory_expand_click" data-attr-data-hint="expand_tooltip"></div>
++		<div id="btn_sort" class="inv-btn-sort" data-event-click="my_inventory_sort_click">整理</div>
+ 
+ 		<!-- Set/Socket option header: one centred line with both labels at the same size (the native
+ 		     client shrank each label into its own narrow box, so a long label came out smaller -- not
+diff --git a/src/bin/Data/Interface/RmlUi/themes/modern/my_inventory.rcss b/src/bin/Data/Interface/RmlUi/themes/modern/my_inventory.rcss
+index 9a01574..9bd38df 100644
+--- a/src/bin/Data/Interface/RmlUi/themes/modern/my_inventory.rcss
++++ b/src/bin/Data/Interface/RmlUi/themes/modern/my_inventory.rcss
+@@ -195,3 +195,20 @@
+ /* The grid's clicks are native (CInventoryCtrl), so the placed panel takes no pointer events; its
+    controls take their own. */
+ #panel.slot-placed { pointer-events: none; }
++
++.inv-btn-sort {
++	position: absolute;
++	left: 148px;
++	top: 8px;
++	width: 38px;
++	height: 18px;
++	text-align: center;
++	font-size: 12px;
++	font-weight: bold;
++	color: #ffcc1a;
++	background-color: #3a2a18;
++	border: 1px #8a6a2a;
++	cursor: pointer;
++	pointer-events: auto;
++}
++.inv-btn-sort:hover { filter: brightness(1.3); }
+diff --git a/src/bin/Data/Interface/RmlUi/themes/modern/my_inventory.rml b/src/bin/Data/Interface/RmlUi/themes/modern/my_inventory.rml
+index 2acd3d0..6d6c0ee 100644
+--- a/src/bin/Data/Interface/RmlUi/themes/modern/my_inventory.rml
++++ b/src/bin/Data/Interface/RmlUi/themes/modern/my_inventory.rml
+@@ -88,6 +88,7 @@
+ 		<div id="btn_expand" class="modern-icon-btn-px inv-btn-expand" data-event-click="my_inventory_expand_click" data-attr-data-hint="expand_tooltip">
+ 			<span class="modern-icon-btn-glyph-px">+</span>
+ 		</div>
++		<div id="btn_sort" class="inv-btn-sort" data-event-click="my_inventory_sort_click">整理</div>
+ 
+ 		<!-- Set/Socket option header labels, each spanning half of #panel's width to match the
+ 		     former native hover-rect split. -->
+diff --git a/src/source/UI/Character/NameWindow.cpp b/src/source/UI/Character/NameWindow.cpp
+index 77e532c..f995b00 100644
+--- a/src/source/UI/Character/NameWindow.cpp
++++ b/src/source/UI/Character/NameWindow.cpp
+@@ -133,10 +133,7 @@ bool mu::ui::window::CNameWindow::UpdateKeyEvent()
+         m_bShowItemName = !m_bShowItemName;
+     }
+ 
+-    if (mu::ui::window::IsPress(VK_F8) == true)
+-    {
+-        m_bShowMonsterHealthBar = !m_bShowMonsterHealthBar;
+-    }
++    // Zhang custom: F8 is backpack sort (HotKey.cpp); monster HP bar toggle removed.
+ 
+     return true;
+ }
+diff --git a/src/source/UI/HUD/HotKey.cpp b/src/source/UI/HUD/HotKey.cpp
+index 8d1cd98..ced6950 100644
+--- a/src/source/UI/HUD/HotKey.cpp
++++ b/src/source/UI/HUD/HotKey.cpp
+@@ -1,5 +1,7 @@
+ #include "stdafx.h"
+ #include "GameLogic/Commands/ChatCommandCatalog.h"
++#include "Engine/Object/ZzzCharacter.h"
++#include "Network/Server/WSclient.h"
+ #include "I18N/All.h"
+ 
+ #include "UI/HUD/HotKey.h"
+@@ -281,6 +283,23 @@ bool mu::ui::window::CHotKey::UpdateKeyEvent()
+ 
+         return false;
+     }
++    else if (mu::ui::window::IsPress(VK_F8) == true)
++    {
++        // Zhang custom: F8 sorts the backpack (server /sort command), no chat typing.
++        if (SocketClient != nullptr)
++        {
++            SocketClient->ToGameServer()->SendPublicChatMessage(MU_C16(Hero->ID), MU_C16(L"/sort"));
++        }
++        PlayBuffer(SOUND_CLICK01);
++        return false;
++    }
++    else if (mu::ui::window::IsPress(VK_F9) == true)
++    {
++        // Zhang custom: F9 opens the warp/move menu (same as M).
++        g_pNewUISystem->Toggle(mu::ui::window::INTERFACE_MOVEMAP);
++        PlayBuffer(SOUND_CLICK01);
++        return false;
++    }
+     else if (mu::ui::window::IsPress(VK_TAB) == true && gMapManager.InBattleCastle() == true)
+     {
+         g_pNewUISystem->Toggle(mu::ui::window::INTERFACE_SIEGEWARFARE);
+diff --git a/src/source/UI/Inventory/MyInventory.cpp b/src/source/UI/Inventory/MyInventory.cpp
+index 4b3f89c..a10e8ab 100644
+--- a/src/source/UI/Inventory/MyInventory.cpp
++++ b/src/source/UI/Inventory/MyInventory.cpp
+@@ -24,6 +24,8 @@ extern bool SelectFlag;
+ #include "GameLogic/Items/CSItemOption.h"
+ #include "World/MapInfra/MapManager.h"
+ #include "Network/Server/SocketSystem.h"
++#include "Network/Server/WSclient.h"
++#include "Engine/Object/ZzzCharacter.h"
+ #include "World/MapInfra/PortalMgr.h"
+ #ifdef CSK_FIX_BLUELUCKYBAG_MOVECOMMAND
+ #include "GameLogic/Events/Event.h"
+@@ -216,6 +218,16 @@ void CMyInventory::BindRmlModel(Rml::DataModelConstructor& c, MyInventoryRmlMode
+                 g_pNewUISystem->Hide(INTERFACE_PURCHASESHOP_INVENTORY);
+             }
+         });
++    c.BindEventCallback("my_inventory_sort_click",
++        [this](Rml::DataModelHandle, Rml::Event&, const Rml::VariantList&)
++        {
++            // Zhang custom: sort button sends the server /sort command.
++            if (SocketClient != nullptr)
++            {
++                SocketClient->ToGameServer()->SendPublicChatMessage(MU_C16(Hero->ID), MU_C16(L"/sort"));
++            }
++            PlayBuffer(SOUND_CLICK01);
++        });
+     c.BindEventCallback("my_inventory_expand_click",
+         [this](Rml::DataModelHandle, Rml::Event&, const Rml::VariantList&) { g_pNewUISystem->Toggle(INTERFACE_INVENTORY_EXT); });
+ }
